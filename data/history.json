@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797870462304,
+ "updatedAt": 1797894676521,
  "sites": {
   "Site Vynex": {
    "days": {
@@ -384,16 +384,16 @@
      "totalMs": 4557
     },
     "2026-12-21": {
-     "checks": 3,
-     "up": 3,
-     "totalMs": 2912
+     "checks": 4,
+     "up": 4,
+     "totalMs": 4027
     }
    },
    "last": {
     "ok": true,
     "status": 200,
-    "ms": 1406,
-    "at": 1797870461974,
+    "ms": 1115,
+    "at": 1797894676436,
     "error": null
    },
    "incidents": []
@@ -781,16 +781,16 @@
      "totalMs": 600
     },
     "2026-12-21": {
-     "checks": 3,
-     "up": 3,
-     "totalMs": 927
+     "checks": 4,
+     "up": 4,
+     "totalMs": 978
     }
    },
    "last": {
     "ok": true,
     "status": 401,
-    "ms": 701,
-    "at": 1797870462301,
+    "ms": 51,
+    "at": 1797894676519,
     "error": null
    },
    "incidents": []
@@ -1178,16 +1178,16 @@
      "totalMs": 1027
     },
     "2026-12-21": {
-     "checks": 3,
-     "up": 3,
-     "totalMs": 1094
+     "checks": 4,
+     "up": 4,
+     "totalMs": 1164
     }
    },
    "last": {
     "ok": true,
     "status": 400,
-    "ms": 725,
-    "at": 1797870462302,
+    "ms": 70,
+    "at": 1797894676519,
     "error": null
    },
    "incidents": [
@@ -1581,17 +1581,17 @@
      "totalMs": 2399
     },
     "2026-12-21": {
-     "checks": 3,
-     "up": 2,
-     "totalMs": 733
+     "checks": 4,
+     "up": 3,
+     "totalMs": 979
     }
    },
    "last": {
-    "ok": false,
-    "status": null,
-    "ms": 691,
-    "at": 1797870462303,
-    "error": "ETIMEDOUT"
+    "ok": true,
+    "status": 200,
+    "ms": 246,
+    "at": 1797894676520,
+    "error": null
    },
    "incidents": [
     {
@@ -1606,7 +1606,7 @@
     },
     {
      "start": 1797870462303,
-     "end": null,
+     "end": 1797894676520,
      "error": "ETIMEDOUT"
     }
    ]
@@ -1994,16 +1994,16 @@
      "totalMs": 2660
     },
     "2026-12-21": {
-     "checks": 3,
-     "up": 3,
-     "totalMs": 1721
+     "checks": 4,
+     "up": 4,
+     "totalMs": 1833
     }
    },
    "last": {
     "ok": true,
     "status": 200,
-    "ms": 797,
-    "at": 1797870462304,
+    "ms": 112,
+    "at": 1797894676521,
     "error": null
    },
    "incidents": [
