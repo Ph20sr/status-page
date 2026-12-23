@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797981859666,
+ "updatedAt": 1797996481591,
  "sites": {
   "Site Vynex": {
    "days": {
@@ -392,13 +392,18 @@
      "checks": 4,
      "up": 4,
      "totalMs": 3450
+    },
+    "2026-12-23": {
+     "checks": 1,
+     "up": 1,
+     "totalMs": 821
     }
    },
    "last": {
     "ok": true,
     "status": 200,
-    "ms": 970,
-    "at": 1797981859617,
+    "ms": 821,
+    "at": 1797996481485,
     "error": null
    },
    "incidents": []
@@ -794,13 +799,18 @@
      "checks": 4,
      "up": 4,
      "totalMs": 403
+    },
+    "2026-12-23": {
+     "checks": 1,
+     "up": 1,
+     "totalMs": 28
     }
    },
    "last": {
     "ok": true,
     "status": 401,
-    "ms": 81,
-    "at": 1797981859663,
+    "ms": 28,
+    "at": 1797996481589,
     "error": null
    },
    "incidents": []
@@ -1196,13 +1206,18 @@
      "checks": 4,
      "up": 4,
      "totalMs": 624
+    },
+    "2026-12-23": {
+     "checks": 1,
+     "up": 1,
+     "totalMs": 33
     }
    },
    "last": {
     "ok": true,
     "status": 400,
-    "ms": 176,
-    "at": 1797981859664,
+    "ms": 33,
+    "at": 1797996481590,
     "error": null
    },
    "incidents": [
@@ -1604,13 +1619,18 @@
      "checks": 4,
      "up": 4,
      "totalMs": 2230
+    },
+    "2026-12-23": {
+     "checks": 1,
+     "up": 1,
+     "totalMs": 49
     }
    },
    "last": {
     "ok": true,
     "status": 200,
-    "ms": 703,
-    "at": 1797981859665,
+    "ms": 49,
+    "at": 1797996481590,
     "error": null
    },
    "incidents": [
@@ -2022,13 +2042,18 @@
      "checks": 4,
      "up": 4,
      "totalMs": 2427
+    },
+    "2026-12-23": {
+     "checks": 1,
+     "up": 1,
+     "totalMs": 137
     }
    },
    "last": {
     "ok": true,
     "status": 200,
-    "ms": 697,
-    "at": 1797981859666,
+    "ms": 137,
+    "at": 1797996481591,
     "error": null
    },
    "incidents": [
